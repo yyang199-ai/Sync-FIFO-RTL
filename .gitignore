@@ -1,0 +1,18 @@
+# Generated build artifacts
+/build/
+
+# Proprietary Nangate45 standard cell library
+/lib/
+
+# Simulation generated files
+*.vvp
+*.vcd
+*.bak
+
+# Generated simulation executable
+/sim/tb/sim_sync_fifo
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/

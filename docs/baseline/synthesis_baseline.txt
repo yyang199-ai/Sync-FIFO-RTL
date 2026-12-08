@@ -1,0 +1,13 @@
+========== SYNC FIFO V1.0 BASELINE ==========
+RTL: sync_fifo_baseline.v
+
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+  mapped 149 $_DFF_P_ cells to \DFF_X1 cells.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC RESULTS:           MUX2_X1 cells:      209
+   Number of cells:                557
+     DFF_X1                        149
+     MUX2_X1                       209
+   Chip area for module '\sync_fifo': 1257.648000
